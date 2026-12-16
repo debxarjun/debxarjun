@@ -1,43 +1,90 @@
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Hi!%20I'm%20Debarjun%20👋&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+</p>
 
-# Hi, I'm Debarjun 👋
+<h3 align="center">
+Full Stack Developer | Code Explorer | Lifelong Learner
+</h3>
 
-**Second-year B.Tech student in Computer Science & Engineering (AI & ML) at VIT Chennai**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=Web+Developer;AI+%26+ML+Enthusiast;Always+Learning+New+Things" />
+</p>
 
-I enjoy building useful web applications and exploring how AI and computer vision can solve real problems.
+<br>
 
-[Portfolio](https://portfolio-deb.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/debarjun-chatterjee-02b843335/) · [Email](mailto:devchatterjee1707@gmail.com)
-
-</div>
+<h2 align="center">
+Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp; JavaScript
+</h2>
 
 ---
 
-## About
+# 👨‍💻 About Me
 
-I'm interested in Artificial Intelligence, Machine Learning, Computer Vision, and full-stack development. I learn best by building: turning an idea into a working prototype, understanding the trade-offs, and improving it through hands-on work.
+- 🎓 CSE Student  
+- 💻 Passionate about futuristic web development  
+- 🚀 Building creative and interactive websites  
+- 🤖 Interested in AI, ML & Robotics 
+- 🌌 Love blending technology with aesthetics  
 
-I'm open to internship and research opportunities, and to collaborating on practical AI and software projects.
+---
 
-## Featured projects
 
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| [HostelFix](https://github.com/debxarjun/hostelfix) | Hostel maintenance and complaint management for students, wardens, and technicians, with assignment, notifications, reporting, and deadline escalation. | Python, Flask, HTML/CSS/JavaScript, MySQL, SQLite |
-| [Pathwise](https://github.com/debxarjun/Pathwise) | Career workspace with resume analysis and building, job matching, application tracking, roadmaps, and interview practice. | JavaScript, Vite, PDF.js, browser APIs |
-| [GestureOS](https://github.com/debxarjun/GestureOS) | A browser music player controlled with hand gestures. | JavaScript, MediaPipe Hands, Web Audio API |
-| [Gestura](https://github.com/debxarjun/slideshow) | Present and annotate PDF and PowerPoint slides with hand gestures. | JavaScript, MediaPipe Hands, PDF.js, JSZip |
-| [Proctor Exam](https://github.com/debxarjun/proctor-exam) | Browser-based exam sessions with local face-detection checks. | JavaScript, face-api.js |
-| [PostureAI](https://github.com/debxarjun/posture-ai) | Camera-based posture check-ins with personal session history and movement reminders. | JavaScript, MediaPipe Pose |
-| **Lifeline** | A healthcare emergency app prototype built with my team in 24 hours at Hack-N-Droid 2.0, VIT Chennai (March 2026). | Hackathon team project |
+# 🌐 Connect With Me
 
-## Technical skills
+<p align="center">
+  <a href="https://github.com/debxarjun">
+    <img src="https://img.shields.io/badge/GitHub-DEBARJUN-black?style=for-the-badge&logo=github">
+  </a>
 
-- **Languages:** Python, JavaScript, TypeScript, Java, C/C++, SQL
-- **Web development:** HTML, CSS, React, Next.js, Tailwind CSS, Vite, Flask, FastAPI
-- **AI, data & computer vision:** Machine Learning, OpenCV, MediaPipe Hands/Pose, face-api.js, scikit-learn, Pandas, NumPy
-- **Databases:** MySQL, SQLite, PostgreSQL, Prisma
-- **Tools & deployment:** Git, GitHub, Docker, Vercel, Railway
+  <a href="https://www.linkedin.com/in/debarjun-chatterjee-02b843335/recent-activity/all/">
+    <img src="https://img.shields.io/badge/LinkedIn-DEBARJUN-red?style=for-the-badge&logo=linkedin">
+  </a>
 
-## Let's connect
+  <a href="https://instagram.com/debxarjun">
+    <img src="https://img.shields.io/badge/Instagram-DEBARJUN-darkred?style=for-the-badge&logo=instagram">
+  </a>
 
-I'm always glad to meet people who enjoy learning, building, and sharing ideas. Reach out through [LinkedIn](https://www.linkedin.com/in/debarjun-chatterjee-02b843335/) or [email](mailto:devchatterjee1707@gmail.com).
+  <a href="mailto:devchatterjee1707@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-CONTACT-red?style=for-the-badge&logo=gmail">
+  </a>
+
+  <a href="https://portfolio-deb.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-VISIT_SITE-blue?style=for-the-badge&logo=googlechrome">
+  </a>
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/debxarjun/debxarjun/output/github-contribution-grid-snake-dark.svg">
+</p>
+
+---
+
+# 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,python,java,c,git,github,vscode" />
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&theme=tokyonight" height="170">
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=debxarjun&theme=tokyonight" height="170">
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/debxarjun">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+</p>
