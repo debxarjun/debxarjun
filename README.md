@@ -115,8 +115,16 @@
 
 <div align="center">
 
-<table>
+<p>
+  A collection of projects where software engineering meets AI, automation and real-world problem solving.
+</p>
+
+</div>
+
+<table width="100%">
 <tr>
+
+<!-- PROJECT 1: HOSTELFIX -->
 <td width="50%" valign="top">
 
 <h3 align="center">🏠 HostelFix</h3>
@@ -144,13 +152,14 @@ A comprehensive hostel maintenance and complaint management platform connecting 
 </p>
 
 <p align="center">
-<a href="https://github.com/debxarjun/hostelfix">
+<a href="https://github.com/debxarjun/hostelfix" target="_blank">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
 </td>
 
+<!-- PROJECT 2: YOLOv8 -->
 <td width="50%" valign="top">
 
 <h3 align="center">🚧 YOLOv8 Pothole Detection</h3>
@@ -181,9 +190,11 @@ An AI-powered road damage detection system built using YOLOv8. Trained on 665 an
 </tr>
 
 <tr>
+
+<!-- PROJECT 3: PARKING -->
 <td width="50%" valign="top">
 
-<h3 align="center">🚗 ParKing – Smart Parking System</h3>
+<h3 align="center">🅿️ ParKing – Smart Parking System</h3>
 
 <p align="center">
 A smart parking management platform featuring real-time parking slot availability, dynamic parking zones, vehicle sessions, automated billing and payment tracking, with separate admin and customer access.
@@ -201,9 +212,8 @@ A smart parking management platform featuring real-time parking slot availabilit
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -214,6 +224,7 @@ A smart parking management platform featuring real-time parking slot availabilit
 
 </td>
 
+<!-- PROJECT 4: VISAGETRACK -->
 <td width="50%" valign="top">
 
 <h3 align="center">🧑‍💻 VisageTrack – Smart Attendance</h3>
@@ -247,8 +258,15 @@ An intelligent, full-stack attendance management system featuring real-time faci
 </p>
 
 </td>
+</tr>
+</table>
 
-<td width="50%" valign="top">
+<!-- PROJECT 5: ECHOSIGHT - CENTERED -->
+<div align="center">
+
+<table width="70%">
+<tr>
+<td width="100%" valign="top">
 
 <h3 align="center">🔊 EchoSight – AI Vision Assistant</h3>
 
@@ -283,7 +301,11 @@ An AI-powered accessibility assistant designed for visually impaired individuals
 </tr>
 </table>
 
+</div>
+
 <br/><br/>
+
+<div align="center">
 
 <a href="https://github.com/debxarjun?tab=repositories">
   <img src="https://img.shields.io/badge/🚀%20EXPLORE%20ALL%20MY%20PROJECTS-FF4ECD?style=for-the-badge&logo=github&logoColor=white&labelColor=30105E" height="48"/>
