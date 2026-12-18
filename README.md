@@ -127,7 +127,6 @@ Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp
 ![Render](https://img.shields.io/badge/Render-1a6dff?style=for-the-badge&logo=render&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0d4fc4?style=for-the-badge&logo=railway&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-1a6dff?style=for-the-badge&logo=githubpages&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0d4fc4?style=for-the-badge&logo=razorpay&logoColor=white)
 
 ### 🔧 Developer Tools & Platforms
 
