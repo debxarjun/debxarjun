@@ -1,32 +1,38 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Full%20Stack%20Developer%20%7C%20Agentic%20AI%20Enthusiast&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Full%20Stack%20Engineer%20%7C%20Agentic%20AI%20Enthusiast&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%"/>
 
 <br/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=DA70D6&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+C+%7C+C%2B%2B+%7C+JavaScript;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;AI%2FML+%7C+Computer+Vision+%7C+Agentic+AI;Building+Intelligent+%26+Scalable+Solutions+%F0%9F%9A%80;Research.+Build.+Innovate.+Repeat.+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=DA70D6&center=true&vCenter=true&width=750&lines=Python+%7C+Java+%7C+C+%7C+C%2B%2B+%7C+TypeScript;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;AI%2FML+%7C+Deep+Learning+%7C+Computer+Vision;Agentic+AI+%7C+LLMs+%7C+Multi-Agent+Systems;Building+Intelligent+%26+Scalable+Solutions+%F0%9F%9A%80;Research.+Innovate.+Build.+Deploy.+%E2%9C%A8)](https://git.io/typing-svg)
 
 </div>
 
 <br/>
 
 ---
+
 ## 👨‍💻 &nbsp; About Me
 
 <table>
 <tr>
-<td width="60%" valign="middle">
+<td width="62%" valign="middle">
 
-- 🎓 2nd Year B.Tech CSE (AI & ML) Student at VIT Chennai
-- 🤖 Exploring Artificial Intelligence, Machine Learning & Agentic AI
-- 💻 Full-Stack Developer building scalable and intelligent applications
-- 🧠 Interested in LLMs, Computer Vision & Multi-Agent Systems
-- 🔬 Passionate about research, innovation and real-world problem solving
-- 🏆 Hackathon Winner — Mission'26: Experto Innovatum
-- 🚀 Turning innovative ideas into practical technological solutions
+🎓 2nd Year B.Tech Computer Science & Engineering (AI & ML) student at VIT Chennai.
+
+🤖 Exploring Artificial Intelligence, Machine Learning, Deep Learning and Agentic AI.
+
+💻 Full-Stack Developer building scalable, interactive and intelligent applications.
+
+🧠 Interested in Large Language Models, Computer Vision and Multi-Agent Systems.
+
+🔬 Passionate about research, innovation, automation and solving real-world problems through technology.
+
+🚀 Constantly experimenting with emerging technologies and turning innovative ideas into practical solutions.
 
 </td>
-<td width="40%" align="center" valign="middle">
+
+<td width="38%" align="center" valign="middle">
 
 <img width="320" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" />
 
