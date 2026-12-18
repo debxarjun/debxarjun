@@ -168,29 +168,57 @@ An intelligent face-recognition-based attendance system featuring:
 
 ## 📊 GitHub Statistics
 
-<p align="center">
+<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4ECD&icon_color=8A2BE2&text_color=FFFFFF" alt="GitHub Stats" />
+<a href="https://github.com/debxarjun">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FF4ECD&icon_color=8A2BE2&text_color=FFFFFF&rank_icon=github" alt="Debarjun's GitHub Stats" />
+</a>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=debxarjun&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
+<a href="https://github.com/debxarjun">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF" alt="Top Languages" />
+</a>
 
-</p>
+<br/><br/>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=debxarjun&bg_color=0D1117&color=FFFFFF&line=8A2BE2&point=FF4ECD&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=FF4ECD&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=debxarjun&bg_color=0D1117&color=FFFFFF&line=8A2BE2&point=FF4ECD&area=true&hide_border=true" alt="Contribution Activity Graph" />
+
+</div>
 
 ---
 
-## 🐍 Play a Game
+---
 
-<p align="center">
+## 🎮 A Little Break? Play Snake!
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30105E,50:8A2BE2,100:FF4ECD&height=100&section=header&text=THE%20SNAKE%20GAME&fontSize=35&fontColor=ffffff&animation=fadeIn" width="85%" />
+
+<br/>
+
+### 🐍 Test Your Reflexes!
+
+A classic Snake Game, built with HTML, CSS and JavaScript.
+
+**Eat. Grow. Survive. Beat Your High Score!**
+
+<br/>
 
 <a href="https://debxarjun.github.io/snake-game/">
-<img src="https://img.shields.io/badge/PLAY%20SNAKE-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white" />
+<img src="https://img.shields.io/badge/▶%20PLAY%20NOW-FF4ECD?style=for-the-badge&logoColor=white&labelColor=30105E" height="45" />
 </a>
 
-</p>
+<br/><br/>
+
+<sub>⌨️ Arrow Keys / WASD to Move &nbsp; • &nbsp; Spacebar to Pause</sub>
+
+<br/><br/>
+
+</div>
 
 ---
 
