@@ -200,31 +200,64 @@ An intelligent face-recognition-based attendance system featuring:
 
 ---
 
-## 🎮 A Little Break? Play Snake!
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30105E,50:8A2BE2,100:FF4ECD&height=100&section=header&text=THE%20SNAKE%20GAME&fontSize=35&fontColor=ffffff&animation=fadeIn" width="85%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,40:30105E,75:8A2BE2,100:FF4ECD&height=8" width="100%"/>
 
 <br/>
 
-### 🐍 Test Your Reflexes!
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=3000&pause=1000&color=FF4ECD&center=true&vCenter=true&width=600&lines=INSERT+COIN...;READY+PLAYER+ONE%3F;WELCOME+TO+THE+NEON+ARCADE" />
 
-A classic Snake Game, built with HTML, CSS and JavaScript.
+### 🐍 THE SNAKE GAME
+**A CLASSIC GAME. A NEW-AGE LOOK.**
 
-**Eat. Grow. Survive. Beat Your High Score!**
+<sub>BUILT WITH HTML • CSS • JAVASCRIPT</sub>
+
+<br/>
+
+<!-- GAMEPLAY PREVIEW -->
+<table width="100%">
+<tr>
+<td align="center">
+
+<img src="assets/snake-game-preview.gif" width="95%" alt="Snake Game Live Gameplay Preview"/>
+
+<br/>
+
+<sub>▶ GAMEPLAY PREVIEW • AUTOPLAY • LOOPING</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <a href="https://debxarjun.github.io/snake-game/">
-<img src="https://img.shields.io/badge/▶%20PLAY%20NOW-FF4ECD?style=for-the-badge&logoColor=white&labelColor=30105E" height="45" />
+<img src="https://img.shields.io/badge/▶%20PLAY%20THE%20GAME-FF4ECD?style=for-the-badge&logoColor=white&labelColor=30105E" height="48"/>
 </a>
 
 <br/><br/>
 
-<sub>⌨️ Arrow Keys / WASD to Move &nbsp; • &nbsp; Spacebar to Pause</sub>
+| 🎯 OBJECTIVE | 🎮 CONTROLS | 🏆 CHALLENGE |
+|:---:|:---:|:---:|
+| Eat & Grow | Arrow Keys / WASD | Beat Your Best Score |
+| Avoid Collisions | Spacebar to Pause | Survive Longer |
+
+<br/>
+
+<img src="https://img.shields.io/badge/HTML5-30105E?style=flat-square&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-30105E?style=flat-square&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/JavaScript-30105E?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
 
 <br/><br/>
+
+**EAT. GROW. SURVIVE. REPEAT.**
+
+<sub>Designed & Developed by Debarjun Chatterjee</sub>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4ECD,50:8A2BE2,100:30105E&height=5" width="100%"/>
 
 </div>
 
