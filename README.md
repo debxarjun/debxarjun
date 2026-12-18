@@ -187,9 +187,13 @@
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&border_color=8A2BE2&quote_color=DA70D6&author_color=E6C9FF&bg_color=0D1117" width="100%" alt="Daily Developer Quote"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&border_color=8A2BE2&quote_color=DA70D6&author_color=E6C9FF&bg_color=0D1117" width="100%" alt="Developer Quote"/>
 
 <br/><br/>
+
+*"Building intelligent solutions, one experiment at a time."* 🚀
+
+<br/>
 
 **Thanks for visiting! Let's connect and build something extraordinary.**
 
