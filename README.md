@@ -167,3 +167,32 @@
 </div>
 
 ---
+## 💡 &nbsp; Dev Quote of the Day
+
+<div align="center">
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&border_color=8A2BE2&quote_color=DA70D6&author_color=E6C9FF&bg_color=0d1117)](https://github.com/piyushsuthar/github-readme-quotes)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=debxarjun&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS)
+&nbsp;
+![Followers](https://img.shields.io/github/followers/debxarjun?label=Followers&style=for-the-badge&color=8A2BE2&labelColor=0d1117&logo=github&logoColor=white)
+
+<br/><br/>
+
+*"Building intelligent solutions, one experiment at a time."* 🚀
+
+<br/>
+
+**Thanks for visiting! Let's connect and build something extraordinary.**
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,50:8A2BE2,100:0D1117&height=140&section=footer" width="100%"/>
