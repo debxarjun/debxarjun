@@ -206,54 +206,33 @@ An intelligent face-recognition-based attendance system featuring:
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=3000&pause=1000&color=FF4ECD&center=true&vCenter=true&width=600&lines=INSERT+COIN...;READY+PLAYER+ONE%3F;WELCOME+TO+THE+NEON+ARCADE" />
-
-### 🐍 THE SNAKE GAME
-**A CLASSIC GAME. A NEW-AGE LOOK.**
-
-<sub>BUILT WITH HTML • CSS • JAVASCRIPT</sub>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=3000&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=ENTER+THE+NEON+ARCADE;READY+PLAYER+ONE%3F;LET+THE+GAME+BEGIN!" />
 
 <br/>
 
-<!-- GAMEPLAY PREVIEW -->
-<table width="100%">
+# 🐍 THE SNAKE ARCADE
+
+**EAT. GROW. SURVIVE.**
+
+<br/>
+
+<a href="https://debxarjun.github.io/snake-game/">
+  <img src="https://img.shields.io/badge/▶%20PLAY%20NOW-FF4ECD?style=for-the-badge&logoColor=white&labelColor=30105E" height="55"/>
+</a>
+
+<br/><br/>
+
+<table>
 <tr>
-<td align="center">
-
-<img src="assets/snake-game-preview.gif" width="95%" alt="Snake Game Live Gameplay Preview"/>
-
-<br/>
-
-<sub>▶ GAMEPLAY PREVIEW • AUTOPLAY • LOOPING</sub>
-
-</td>
+<td align="center">🎯<br/><b>EAT</b><br/><sub>Collect the food</sub></td>
+<td align="center">🐍<br/><b>GROW</b><br/><sub>Get longer</sub></td>
+<td align="center">🏆<br/><b>BEAT</b><br/><sub>Set a new record</sub></td>
 </tr>
 </table>
 
 <br/>
 
-<a href="https://debxarjun.github.io/snake-game/">
-<img src="https://img.shields.io/badge/▶%20PLAY%20THE%20GAME-FF4ECD?style=for-the-badge&logoColor=white&labelColor=30105E" height="48"/>
-</a>
-
-<br/><br/>
-
-| 🎯 OBJECTIVE | 🎮 CONTROLS | 🏆 CHALLENGE |
-|:---:|:---:|:---:|
-| Eat & Grow | Arrow Keys / WASD | Beat Your Best Score |
-| Avoid Collisions | Spacebar to Pause | Survive Longer |
-
-<br/>
-
-<img src="https://img.shields.io/badge/HTML5-30105E?style=flat-square&logo=html5&logoColor=E34F26"/>
-<img src="https://img.shields.io/badge/CSS3-30105E?style=flat-square&logo=css3&logoColor=1572B6"/>
-<img src="https://img.shields.io/badge/JavaScript-30105E?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-
-<br/><br/>
-
-**EAT. GROW. SURVIVE. REPEAT.**
-
-<sub>Designed & Developed by Debarjun Chatterjee</sub>
+<sub>⌨️ ARROW KEYS / WASD TO MOVE &nbsp; • &nbsp; SPACEBAR TO PAUSE</sub>
 
 <br/>
 
