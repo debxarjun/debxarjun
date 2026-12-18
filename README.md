@@ -12,44 +12,57 @@
 
 ---
 
-## 👨‍💻 &nbsp; About Me
+## 👨‍💻   About Me
 
-<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"/>
+\<table>
+\<tr>
+\<td width="62%" valign="middle">
 
-- 🎓 CSE Student  
-- 💻 Passionate about futuristic web development  
-- 🚀 Building creative and interactive websites  
-- 🤖 Interested in AI, ML & Robotics 
-- 🌌 Love blending technology with aesthetics  
+- 🎓 2nd Year B.Tech CSE (AI & ML) Student at VIT Chennai
+- 🤖 Exploring Artificial Intelligence, Machine Learning & Agentic AI
+- 💻 Full-Stack Developer building scalable and intelligent applications
+- 🧠 Interested in Multi-Agent Systems, LLMs & Computer Vision
+- 🔬 Passionate about research, innovation and developing real-world solutions
+- 🏆 Hackathon Winner — Mission'26: Experto Innovatum
+- 🚀 Always experimenting with new technologies and turning ideas into reality
+
+\</td> \<td width="38%" align="center" valign="middle">
+
+\<img width="320" src="[https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif](https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif)" />
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🌐 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/debxarjun](https://github.com/debxarjun)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-DEBARJUN-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-DEBARJUN-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/debarjun-chatterjee-02b843335/](https://www.linkedin.com/in/debarjun-chatterjee-02b843335/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-DEBARJUN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-DEBARJUN-8A2BE2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="[https://instagram.com/debxarjun](https://instagram.com/debxarjun)">
+&#x20; \<img src="[https://img.shields.io/badge/Instagram-DEBARJUN-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-DEBARJUN-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<a href="mailto\:devchatterjee1707\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Gmail-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-CONTACT-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\<a href="[https://portfolio-deb.vercel.app/](https://portfolio-deb.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-VISIT_SITE-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-VISIT_SITE-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+
+\</div>
 
 ---
 
-
-# 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/debxarjun">
-    <img src="https://img.shields.io/badge/GitHub-DEBARJUN-black?style=for-the-badge&logo=github">
-  </a>
-
-  <a href="https://www.linkedin.com/in/debarjun-chatterjee-02b843335/recent-activity/all/">
-    <img src="https://img.shields.io/badge/LinkedIn-DEBARJUN-red?style=for-the-badge&logo=linkedin">
-  </a>
-
-  <a href="https://instagram.com/debxarjun">
-    <img src="https://img.shields.io/badge/Instagram-DEBARJUN-darkred?style=for-the-badge&logo=instagram">
-  </a>
-
-  <a href="mailto:devchatterjee1707@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-CONTACT-red?style=for-the-badge&logo=gmail">
-  </a>
-
-  <a href="https://portfolio-deb.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-VISIT_SITE-blue?style=for-the-badge&logo=googlechrome">
-  </a>
-</p>
-
----
 
 # 🐍 Contribution Snake
 
