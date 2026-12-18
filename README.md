@@ -170,33 +170,33 @@ An intelligent face-recognition-based attendance system featuring:
 
 <div align="center">
 
-<!-- GitHub Contribution Calendar -->
-### 🔥 Contribution Activity
+### 🐍 Watch My Contributions Get Eaten!
 
-<img src="https://ghchart.rshah.org/FF4ECD/debxarjun" width="95%" alt="Debarjun's GitHub Contribution Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/debxarjun/debxarjun/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/debxarjun/debxarjun/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/debxarjun/debxarjun/output/github-snake.svg"
+    width="100%" />
+</picture>
 
-<br/><br/>
+<br/>
 
-<!-- GitHub Streak -->
 ### ⚡ Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" width="75%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA"
+  width="75%" />
 
 <br/><br/>
 
-<!-- Top Languages -->
 ### 💻 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF" height="180" alt="Top Languages" />
-
-<br/><br/>
-
-<a href="https://github.com/debxarjun?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF"
+  height="180" />
 
 </div>
-
 ---
 
 ## 🎮 A Little Break? Play Snake!
