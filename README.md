@@ -348,9 +348,8 @@ An AI-powered road damage detection system built using YOLOv8. Trained on 665 an
 ### ⚡ Contribution Streak
 
 <img src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA"
-  width="75%" />
+  width="50%" />
 
-<br/>
 
 ### 💻 Most Used Languages
 
