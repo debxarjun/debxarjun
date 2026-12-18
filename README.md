@@ -197,6 +197,7 @@ An intelligent face-recognition-based attendance system featuring:
   height="180" />
 
 </div>
+
 ---
 
 ## 🎮 A Little Break? Play Snake!
