@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Full%20Stack%20Engineer%20%7C%20Agentic%20AI%20Enthusiast&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Tech%20Innovator&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%"/>
 
 <br/>
 
