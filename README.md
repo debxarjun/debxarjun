@@ -312,7 +312,7 @@ An AI-powered road damage detection system built using YOLOv8. Trained on 665 an
 
 </div>
 
-<br/><br/>
+<br/>
 
 <div align="center">
 
