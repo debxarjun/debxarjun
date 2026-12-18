@@ -1,24 +1,20 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Hi!%20I'm%20Debarjun%20👋&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Full%20Stack%20Developer%20%7C%20Agentic%20AI%20Enthusiast&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%"/>
 
-<h3 align="center">
-Full Stack Developer | Code Explorer | Lifelong Learner
-</h3>
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=Web+Developer;AI+%26+ML+Enthusiast;Always+Learning+New+Things" />
-</p>
+<div align="center">
 
-<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=DA70D6&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+C+%7C+C%2B%2B+%7C+JavaScript;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;AI%2FML+%7C+Computer+Vision+%7C+Agentic+AI;Building+Intelligent+%26+Scalable+Solutions+%F0%9F%9A%80;Research.+Build.+Innovate.+Repeat.+%E2%9C%A8)](https://git.io/typing-svg)
 
-<h2 align="center">
-Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp; JavaScript
-</h2>
+</div>
+
+<br/>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 &nbsp; About Me
+
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"/>
 
 - 🎓 CSE Student  
 - 💻 Passionate about futuristic web development  
