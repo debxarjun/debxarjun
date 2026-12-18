@@ -101,6 +101,17 @@
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 </p>
 
+### 🔌 Embedded, IoT & Hardware
+
+<p>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/RPLIDAR-1E1E1E?style=for-the-badge&logo=lidar&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/GPS%20%2F%20IMU-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Sensors-333333?style=for-the-badge"/>
+</p>
+
 ### ☁️ Cloud & Developer Tools
 
 <p>
