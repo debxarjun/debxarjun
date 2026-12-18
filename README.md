@@ -111,6 +111,7 @@
 
 ---
 
+---
 ## 🚀 Featured Projects
 
 <div align="center">
@@ -159,30 +160,35 @@ A comprehensive hostel maintenance and complaint management platform connecting 
 
 </td>
 
-<!-- PROJECT 2: YOLOv8 -->
+<!-- PROJECT 2: ECHOSIGHT -->
 <td width="50%" valign="top">
 
-<h3 align="center">🚧 YOLOv8 Pothole Detection</h3>
+<h3 align="center">🔊 EchoSight – AI Vision Assistant</h3>
 
 <p align="center">
-An AI-powered road damage detection system built using YOLOv8. Trained on 665 annotated images over 40 epochs, achieving 73.5% mAP@50 for pothole detection.
+An AI-powered accessibility assistant designed for visually impaired individuals. Converts visual information into spoken descriptions through scene understanding, Indian currency recognition, medicine label reading, food package analysis and multilingual voice feedback.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/665%20Training%20Images-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/73.5%25%20mAP%4050-FF4ECD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Powered%20Accessibility-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multilingual%20Voice%20Assistant-FF4ECD?style=for-the-badge"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web%20Speech%20API-8A2BE2?style=flat-square"/>
 </p>
 
 <p align="center">
-<a href="https://lnkd.in/p/eDf2aY2C" target="_blank">
-<img src="https://img.shields.io/badge/▶%20VIEW%20DEMO-FF4ECD?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=30105E"/>
+<a href="https://echosight-one.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4ECD?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30105E"/>
+</a>
+<a href="https://github.com/debxarjun/echosight" target="_blank">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -194,7 +200,7 @@ An AI-powered road damage detection system built using YOLOv8. Trained on 665 an
 <!-- PROJECT 3: PARKING -->
 <td width="50%" valign="top">
 
-<h3 align="center">🅿️ ParKing – Smart Parking System</h3>
+<h3 align="center">🚗 ParKing – Smart Parking System</h3>
 
 <p align="center">
 A smart parking management platform featuring real-time parking slot availability, dynamic parking zones, vehicle sessions, automated billing and payment tracking, with separate admin and customer access.
@@ -261,39 +267,34 @@ An intelligent, full-stack attendance management system featuring real-time faci
 </tr>
 </table>
 
-<!-- PROJECT 5: ECHOSIGHT - CENTERED -->
+<!-- PROJECT 5: YOLOv8 - CENTERED -->
 <div align="center">
 
 <table width="70%">
 <tr>
 <td width="100%" valign="top">
 
-<h3 align="center">🔊 EchoSight – AI Vision Assistant</h3>
+<h3 align="center">🚧 YOLOv8 Pothole Detection</h3>
 
 <p align="center">
-An AI-powered accessibility assistant designed for visually impaired individuals. Converts visual information into spoken descriptions through scene understanding, Indian currency recognition, medicine label reading, food package analysis and multilingual voice feedback.
+An AI-powered road damage detection system built using YOLOv8. Trained on 665 annotated images over 40 epochs, achieving 73.5% mAP@50 for pothole detection.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/AI%20Powered%20Accessibility-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multilingual%20Voice%20Assistant-FF4ECD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/665%20Training%20Images-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/73.5%25%20mAP%4050-FF4ECD?style=for-the-badge"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web%20Speech%20API-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
 </p>
 
 <p align="center">
-<a href="https://echosight-one.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4ECD?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30105E"/>
-</a>
-<a href="https://github.com/debxarjun/echosight" target="_blank">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://lnkd.in/p/eDf2aY2C" target="_blank">
+<img src="https://img.shields.io/badge/▶%20VIEW%20DEMO-FF4ECD?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=30105E"/>
 </a>
 </p>
 
