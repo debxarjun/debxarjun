@@ -185,9 +185,9 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=debxarjun&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS)
-&nbsp;
-![Followers](https://img.shields.io/github/followers/debxarjun?label=Followers&style=for-the-badge&color=8A2BE2&labelColor=0d1117&logo=github&logoColor=white)
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&border_color=8A2BE2&quote_color=DA70D6&author_color=E6C9FF&bg_color=0D1117" width="100%" alt="Random Dev Quote"/>
 
 <br/><br/>
 
