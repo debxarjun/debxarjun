@@ -113,24 +113,62 @@
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 HostelFix
+<h3 align="center">🏠 HostelFix</h3>
 
-A hostel-focused platform designed to simplify maintenance requests, improve communication, and streamline complaint management between students and hostel administration.
+<p align="center">
+A hostel management platform designed to simplify maintenance requests, student complaints, and communication between students and hostel administration.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Hostel%20Management-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Web%20Application-FF4ECD?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<!-- Add the actual technologies used -->
+<img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Backend-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/API-REST-FF6C37?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="HOSTELFIX_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🕳️ YOLOv8 Pothole Detection
+<h3 align="center">🕳️ YOLOv8 Pothole Detection</h3>
 
-A computer vision system that detects potholes using a custom-trained YOLOv8 model.
+<p align="center">
+An AI-powered road damage detection system trained to identify potholes using a custom dataset of 665 annotated images.
+</p>
 
-- 665 annotated images
-- 40 training epochs
-- 73.5% mAP@50
+<p align="center">
+<img src="https://img.shields.io/badge/665%20Images-FF4ECD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/73.5%25%20mAP%4050-8A2BE2?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/>
+</p>
+
+<p align="center">
+<b>40 Training Epochs</b><br/>
+<sub>Custom-trained object detection model</sub>
+</p>
 
 </td>
 </tr>
@@ -138,31 +176,75 @@ A computer vision system that detects potholes using a custom-trained YOLOv8 mod
 <tr>
 <td width="50%" valign="top">
 
-### 🚗 ParKing
+<h3 align="center">🚗 ParKing</h3>
 
-A smart parking management system integrating web technologies and IoT hardware for parking-slot monitoring, vehicle identification, and efficient parking management.
+<p align="center">
+A smart parking management system combining web technologies and IoT hardware for real-time parking slot monitoring, vehicle identification, and parking management.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/IoT%20Integration-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Smart%20Parking-FF4ECD?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square"/>
+<img src="https://img.shields.io/badge/RFID-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/HC--SR04-FF4ECD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="PARKING_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🧑‍💻 Attendance – VisageTrack
+<h3 align="center">👁️ Attendance – VisageTrack</h3>
 
-An intelligent face-recognition-based attendance system featuring:
+<p align="center">
+An intelligent attendance management platform featuring face recognition, liveness detection, and automated attendance tracking.
+</p>
 
-- Face recognition
-- Liveness detection
-- Automated attendance tracking
-- Full-stack architecture
+<p align="center">
+<img src="https://img.shields.io/badge/AI%20Powered-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Face%20Recognition-FF4ECD?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="VISAGETRACK_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-<a href="https://github.com/debxarjun?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+</div>
 
 ---
 
