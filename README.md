@@ -63,11 +63,36 @@ Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp
 
 ---
 
-# 🛠️ Languages & Tools
+## 🛠️ &nbsp; Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,python,java,c,git,github,vscode" />
-</p>
+<div align="center">
+
+### ⚙️ Languages
+![Python](https://img.shields.io/badge/Python-1a6dff?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1a6dff?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-0d4fc4?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-0d4fc4?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a6dff?style=for-the-badge&logo=javascript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0d4fc4?style=for-the-badge&logo=dart&logoColor=white)
+
+### 🌐 Web Development
+![HTML5](https://img.shields.io/badge/HTML5-1a6dff?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0d4fc4?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-0d4fc4?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-1a6dff?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### 📱 Frameworks & Mobile
+![Flutter](https://img.shields.io/badge/Flutter-0d4fc4?style=for-the-badge&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1a6dff?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### 🔧 Tools & Platforms
+![Git](https://img.shields.io/badge/Git-1a6dff?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=4D9FFF)
+![VS Code](https://img.shields.io/badge/VS_Code-0d4fc4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1a6dff?style=for-the-badge&logo=linux&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-0d4fc4?style=for-the-badge&logo=githubpages&logoColor=white)
+
+</div>
 
 ---
 
