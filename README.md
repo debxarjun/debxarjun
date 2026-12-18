@@ -170,25 +170,32 @@ An intelligent face-recognition-based attendance system featuring:
 
 <div align="center">
 
-<a href="https://github.com/debxarjun">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FF4ECD&icon_color=8A2BE2&text_color=FFFFFF&rank_icon=github" alt="Debarjun's GitHub Stats" />
-</a>
+<!-- GitHub Contribution Calendar -->
+### 🔥 Contribution Activity
 
-<a href="https://github.com/debxarjun">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF" alt="Top Languages" />
-</a>
+<img src="https://ghchart.rshah.org/FF4ECD/debxarjun" width="95%" alt="Debarjun's GitHub Contribution Graph" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=FF4ECD&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
+<!-- GitHub Streak -->
+### ⚡ Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" width="75%" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=debxarjun&bg_color=0D1117&color=FFFFFF&line=8A2BE2&point=FF4ECD&area=true&hide_border=true" alt="Contribution Activity Graph" />
+<!-- Top Languages -->
+### 💻 Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF" height="180" alt="Top Languages" />
+
+<br/><br/>
+
+<a href="https://github.com/debxarjun?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
-
----
 
 ---
 
