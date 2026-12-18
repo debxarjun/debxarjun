@@ -155,7 +155,7 @@ Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp
 
 <div align="center">
 
-[![Debarjun's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=debxarjun&bg_color=0d1117&color=4D9FFF&line=1a6dff&point=ffffff&area=true&area_color=0d2d6b&hide_border=false&border_color=1a6dff&radius=8)](https://github.com/debxarjun)
+[![Debarjun's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=debxarjun&bg_color=0d1117&color=4D9FFF&line=1a6dff&point=ffffff&area=true&area_color=0d2d6b&hide_border=false&border_color=1a6dff&radius=8)](https://github.com/debxarjun)
 
 </div>
 
