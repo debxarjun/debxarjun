@@ -247,6 +247,39 @@ An intelligent, full-stack attendance management system featuring real-time faci
 </p>
 
 </td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🔊 EchoSight – AI Vision Assistant</h3>
+
+<p align="center">
+An AI-powered accessibility assistant designed for visually impaired individuals. Converts visual information into spoken descriptions through scene understanding, Indian currency recognition, medicine label reading, food package analysis and multilingual voice feedback.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI%20Powered%20Accessibility-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multilingual%20Voice%20Assistant-FF4ECD?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web%20Speech%20API-8A2BE2?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://echosight-one.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4ECD?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30105E"/>
+</a>
+<a href="https://github.com/debxarjun/echosight" target="_blank">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
 </tr>
 </table>
 
