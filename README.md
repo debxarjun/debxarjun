@@ -189,7 +189,7 @@ An intelligent face-recognition-based attendance system featuring:
 <img src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA"
   width="75%" />
 
-<br/><br/>
+<br/>
 
 ### 💻 Most Used Languages
 
