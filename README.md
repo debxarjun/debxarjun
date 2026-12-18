@@ -1,40 +1,33 @@
-<!-- ======================= HEADER ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:30105e,75:8a2be2,100:ff4ecd&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Tech%20Innovator&descAlignY=62&descSize=17&descColor=e6c9ff&animation=fadeIn" width="100%" alt="Debarjun profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,50:8A2BE2,100:0D1117&height=220&section=header&text=Hi%20I'm%20Debarjun%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
-<br/>
+<h3>Software Developer | AI/ML Enthusiast | Tech Innovator</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=DA70D6&center=true&vCenter=true&width=750&lines=Python+%7C+Java+%7C+C+%7C+C%2B%2B+%7C+TypeScript;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;AI%2FML+%7C+Deep+Learning+%7C+Computer+Vision;Agentic+AI+%7C+LLMs+%7C+Multi-Agent+Systems;Building+Intelligent+%26+Scalable+Solutions+%F0%9F%9A%80;Research.+Innovate.+Build.+Deploy.+%E2%9C%A8)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=Building+intelligent+solutions;Exploring+AI%2C+ML+%26+full-stack+development;Turning+ideas+into+real-world+projects" alt="Typing SVG" />
 
 </div>
 
-<br/>
-
 ---
 
-## 👨‍💻 About Me
+## 🙋‍♂️ About Me
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="65%" valign="middle">
 
-🎓 2nd-year B.Tech Computer Science & Engineering (AI & ML) student at VIT Chennai.
+🎓 2nd-year B.Tech Computer Science and Engineering (AI & ML) student at VIT Chennai.
 
-🤖 Exploring Artificial Intelligence, Machine Learning, Deep Learning and Agentic AI.
+🤖 Passionate about Artificial Intelligence, Machine Learning, and Agentic AI.
 
-💻 Building full-stack applications, intelligent systems and practical software solutions.
+💻 I enjoy building full-stack applications and solving real-world problems through technology.
 
-🧠 Interested in Large Language Models, Computer Vision and Multi-Agent Systems.
-
-🔬 Passionate about research, innovation, automation and solving real-world problems through technology.
-
-🚀 Constantly experimenting with emerging technologies and turning ideas into working products.
+🚀 Always learning, experimenting, and building something new.
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="35%" align="center">
 
-<img width="300" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Coding animation"/>
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="190" alt="Developer coding animation" />
 
 </td>
 </tr>
@@ -44,280 +37,177 @@
 
 ## 🌐 Connect With Me
 
-<div align="center">
+<p align="center">
 
-<a href="https://github.com/debxarjun"><img src="https://img.shields.io/badge/GitHub-DEBARJUN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/debarjun-chatterjee-02b843335/"><img src="https://img.shields.io/badge/LinkedIn-DEBARJUN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/debxarjun"><img src="https://img.shields.io/badge/Instagram-DEBARJUN-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:devchatterjee1707@gmail.com"><img src="https://img.shields.io/badge/Gmail-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://portfolio-deb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-VISIT_SITE-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portfolio-deb.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-</div>
+<a href="https://www.linkedin.com/in/debarjun-chatterjee-02b843335/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
----
+<a href="https://github.com/debxarjun">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-## 🛠️ Tech Stack
+<a href="https://instagram.com/debxarjun">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-<div align="center">
+<a href="mailto:devchatterjee1707@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-### ⚙️ Programming Languages
-
-![Python](https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-30105E?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-8A2BE2?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-30105E?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-8A2BE2?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-30105E?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-8A2BE2?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 AI, Machine Learning & Computer Vision
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-30105E?style=for-the-badge&logo=pytorch&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-30105E?style=for-the-badge&logo=probot&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-30105E?style=for-the-badge&logo=ultralytics&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-8A2BE2?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-30105E?style=for-the-badge&logo=google&logoColor=white)
-
-### 🌐 Web Development & Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-8A2BE2?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-30105E?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-8A2BE2?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-30105E?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-8A2BE2?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-30105E?style=for-the-badge&logo=vite&logoColor=white)
-
-### ⚡ Backend Development & APIs
-
-![Node.js](https://img.shields.io/badge/Node.js-8A2BE2?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-30105E?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-8A2BE2?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-30105E?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🗄️ Databases & Authentication
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8A2BE2?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-30105E?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-8A2BE2?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-30105E?style=for-the-badge&logo=prisma&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-8A2BE2?style=for-the-badge&logo=neo4j&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-30105E?style=for-the-badge&logo=oracle&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-8A2BE2?style=for-the-badge&logo=clerk&logoColor=white)
-
-### 🔌 Hardware & Embedded Systems
-
-![Arduino](https://img.shields.io/badge/Arduino-8A2BE2?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-30105E?style=for-the-badge&logo=espressif&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-8A2BE2?style=for-the-badge&logo=internetofthings&logoColor=white)
-
-### ☁️ Cloud, Deployment & DevOps
-
-![Vercel](https://img.shields.io/badge/Vercel-30105E?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-8A2BE2?style=for-the-badge&logo=render&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-30105E?style=for-the-badge&logo=railway&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white)
-
-### 🔧 Developer Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-8A2BE2?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-30105E?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-8A2BE2?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-30105E?style=for-the-badge&logo=linux&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-8A2BE2?style=for-the-badge&logo=postman&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-30105E?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-</div>
+</p>
 
 ---
 
-## 🚀 Technical Projects
+## 🛠️ Tech Stack & Technologies
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts&theme=dark" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+</p>
+
+### 🤖 AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" />
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black" />
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Agentic%20AI-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer%20Vision-00897B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-10A37F?style=for-the-badge" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+</p>
+
+### ☁️ Cloud & Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vercel,github,git,arduino,vscode,postman&theme=dark" />
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+</p>
+
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ VisageTrack — Smart Attendance
+### 🏠 HostelFix
 
-An intelligent attendance platform combining face recognition and liveness verification.
-
-- Face-recognition-based attendance tracking.
-- Liveness detection to reduce spoofing.
-- Admin dashboard, attendance records and exports.
-- Full-stack implementation with computer vision.
-
-**Tech:** Next.js, TypeScript, FastAPI, PostgreSQL, Prisma, OpenCV, MediaPipe.
+A hostel-focused platform designed to simplify maintenance requests, improve communication, and streamline complaint management between students and hostel administration.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ ProctorAI — AI-Powered Exam Proctoring
+### 🕳️ YOLOv8 Pothole Detection
 
-A computer-vision-based proctoring system designed to identify suspicious examination activity.
+A computer vision system that detects potholes using a custom-trained YOLOv8 model.
 
-- Real-time visual monitoring and event detection.
-- Identity verification and behavioural signals.
-- Risk-scoring approach for flagged events.
-- Designed to support more reliable online assessments.
-
-**Focus:** Computer Vision, AI, identity verification and risk analysis.
+- 665 annotated images
+- 40 training epochs
+- 73.5% mAP@50
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🧍 PostureAI — Intelligent Posture Analysis
+### 🚗 ParKing
 
-A vision-based system for analysing posture and providing feedback.
-
-- Human pose estimation and landmark tracking.
-- Posture analysis using body-position signals.
-- Feedback-oriented approach to posture awareness.
-- Computer-vision-based movement analysis.
-
-**Focus:** Python, Computer Vision, Pose Estimation and MediaPipe.
+A smart parking management system integrating web technologies and IoT hardware for parking-slot monitoring, vehicle identification, and efficient parking management.
 
 </td>
 <td width="50%" valign="top">
 
-### 🎙️ InterviewAI — AI Interview Simulator
+### 🧑‍💻 Attendance – VisageTrack
 
-An AI-powered platform for practising interviews and receiving structured feedback.
+An intelligent face-recognition-based attendance system featuring:
 
-- Interactive mock interview experience.
-- LLM-powered questions and responses.
-- AI-based evaluation and feedback.
-- Full-stack application with authentication.
-
-**Tech:** Next.js, Clerk, OpenAI API.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🚧 YOLOv8 — Pothole Detection
-
-A deep-learning computer vision model trained to identify potholes in road images.
-
-- Prepared and annotated a dataset of **665 images**.
-- Trained using transfer learning for **40 epochs** on Google Colab GPU.
-- Achieved **73.5% mAP@50** in the reported experiment.
-- Explored real-time detection for road-condition monitoring.
-
-**Tech:** Python, YOLOv8, OpenCV, Google Colab.
+- Face recognition
+- Liveness detection
+- Automated attendance tracking
+- Full-stack architecture
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
+<p align="center">
 <a href="https://github.com/debxarjun?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Projects-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-</div>
-
----
-
-## 🧪 Research & Development
-
-### 🧠 AURA-HIVE
-**Autonomous Unified Resilience Architecture with Hardware-Integrated Verification and Execution**
-
-An ongoing research and development initiative exploring Agentic AI and hardware-integrated autonomous systems.
-
-- Exploring multi-agent coordination and autonomous decision-making.
-- Bridging AI reasoning with physical-world sensing and execution.
-- Investigating verification, resilience and human oversight in autonomous workflows.
-- Software + embedded hardware direction using available microcontrollers and sensors.
-
-**Focus:** Agentic AI, Multi-Agent Systems, LLMs, Embedded Systems and IoT.
-
----
-
-## 💼 Experience & Leadership
-
-| Role | Organization / Project |
-|---|---|
-| 🛒 **Builder — QuickKart** | Full-stack grocery delivery application for a single-store business, with customer ordering, inventory, payments, order tracking and admin/delivery workflows. |
-| 🎨 **Bengali Literary Society** | Active contributor to campus cultural activities, event coordination and creative work at VIT Chennai. |
-
----
-
-## 🎓 Education
-
-**B.Tech — Computer Science & Engineering (AI & ML)**  
-Vellore Institute of Technology, Chennai
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="Debarjun's GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=debxarjun&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4ECD&icon_color=8A2BE2&text_color=FFFFFF" alt="GitHub Stats" />
 
-<img height="170" src="https://streak-stats.demolab.com?user=debxarjun&theme=dark&hide_border=true&background=0D1117&ring=8A2BE2&fire=FF4ECD&currStreakLabel=E6C9FF&sideLabels=E6C9FF&dates=AAAAAA" alt="GitHub streak"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=debxarjun&hide_border=true&background=0D1117&ring=FF4ECD&fire=8A2BE2&currStreakLabel=FF4ECD&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
 
-</div>
+</p>
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/debxarjun/debxarjun/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-</div>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=debxarjun&bg_color=0D1117&color=FFFFFF&line=8A2BE2&point=FF4ECD&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+</p>
 
 ---
 
-## 🎮 Take a Break — Play Snake!
+## 🐍 Play a Game
 
-<div align="center">
-
-A little retro game break. Grab the food, grow your snake and beat your high score!
+<p align="center">
 
 <a href="https://debxarjun.github.io/snake-game/">
-<img src="https://img.shields.io/badge/▶_PLAY_SNAKE-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Snake game"/>
+<img src="https://img.shields.io/badge/PLAY%20SNAKE-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white" />
 </a>
 
-<br/><br/>
-
-<sub>Use the arrow keys or WASD to move. Press Space to pause and Enter to restart.</sub>
-
-</div>
+</p>
 
 ---
 
-## 💡 Dev Quote
+## 💬 Dev Quote
 
-<div align="center">
+<p align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&border_color=8A2BE2&quote_color=DA70D6&author_color=E6C9FF&bg_color=0d1117" width="100%" alt="Random developer quote"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
 
-</div>
+</p>
 
 ---
 
 <div align="center">
 
-<br/>
+### "Building intelligent solutions, one experiment at a time." 🚀
 
-*"Building intelligent solutions, one experiment at a time."* 🚀
-
-<br/>
-
-**Thanks for visiting! Let's connect and build something extraordinary.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,50:8A2BE2,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,50:8A2BE2,100:0D1117&height=140&section=footer" width="100%" alt="Profile footer"/>
