@@ -195,9 +195,6 @@ An AI-powered accessibility assistant designed for visually impaired individuals
 </p>
 
 <p align="center">
-<a href="https://echosight-one.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4ECD?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30105E"/>
-</a>
 <a href="https://github.com/debxarjun/echosight" target="_blank">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
