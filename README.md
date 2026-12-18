@@ -4,7 +4,7 @@
 
 <h3>Software Developer | AI/ML Enthusiast | Tech Innovator</h3>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=2500&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=LET+THE+GAME+BEGIN!;ENTER+THE+ARCADE...;PLAYER+READY%3F" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=Building+intelligent+solutions;Exploring+AI%2C+ML+%26+full-stack+development;Turning+ideas+into+real-world+projects" alt="Typing SVG" />
 
 </div>
 
@@ -206,7 +206,7 @@ An intelligent face-recognition-based attendance system featuring:
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=3000&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=ENTER+THE+NEON+ARCADE;READY+PLAYER+ONE%3F;LET+THE+GAME+BEGIN!" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=30&duration=2500&pause=1000&color=FF4ECD&center=true&vCenter=true&width=650&lines=LET+THE+GAME+BEGIN!;ENTER+THE+ARCADE...;PLAYER+READY%3F" />
 
 <br/>
 
