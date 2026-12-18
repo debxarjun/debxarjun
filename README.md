@@ -244,6 +244,15 @@ An intelligent attendance management platform featuring face recognition, livene
 </tr>
 </table>
 
+<br/><br/>
+
+<a href="https://github.com/debxarjun?tab=repositories">
+  <img src="https://img.shields.io/badge/🚀%20EXPLORE%20ALL%20MY%20PROJECTS-FF4ECD?style=for-the-badge&logo=github&logoColor=white&labelColor=30105E" height="48"/>
+</a>
+
+<br/>
+<sub>Discover more experiments, ideas and creations.</sub>
+
 </div>
 
 ---
