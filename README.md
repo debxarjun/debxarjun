@@ -63,34 +63,80 @@ Python &nbsp; | &nbsp; Java &nbsp; | &nbsp; C &nbsp; | &nbsp; C++ &nbsp; | &nbsp
 
 ---
 
-## 🛠️ &nbsp; Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### ⚙️ Languages
+### ⚙️ Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-1a6dff?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-1a6dff?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-0d4fc4?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-0d4fc4?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a6dff?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d4fc4?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1a6dff?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0d4fc4?style=for-the-badge&logo=dart&logoColor=white)
 
-### 🌐 Web Development
+### 🤖 AI, Machine Learning & Computer Vision
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-1a6dff?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-0d4fc4?style=for-the-badge&logo=pytorch&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-1a6dff?style=for-the-badge&logo=openai&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0d4fc4?style=for-the-badge&logo=probot&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-1a6dff?style=for-the-badge&logo=googlegemini&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-0d4fc4?style=for-the-badge&logo=ultralytics&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-1a6dff?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0d4fc4?style=for-the-badge&logo=google&logoColor=white)
+
+### 🌐 Web Development & Frontend
+
 ![HTML5](https://img.shields.io/badge/HTML5-1a6dff?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-0d4fc4?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-0d4fc4?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-1a6dff?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-1a6dff?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d4fc4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-1a6dff?style=for-the-badge&logo=vite&logoColor=white)
 
-### 📱 Frameworks & Mobile
-![Flutter](https://img.shields.io/badge/Flutter-0d4fc4?style=for-the-badge&logo=flutter&logoColor=white)
+### ⚡ Backend Development & APIs
+
 ![Node.js](https://img.shields.io/badge/Node.js-1a6dff?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-0d4fc4?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a6dff?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0d4fc4?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 🔧 Tools & Platforms
+### 🗄️ Databases & Authentication
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a6dff?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d4fc4?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1a6dff?style=for-the-badge&logo=supabase&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-0d4fc4?style=for-the-badge&logo=prisma&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-1a6dff?style=for-the-badge&logo=neo4j&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_SQL-0d4fc4?style=for-the-badge&logo=oracle&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-1a6dff?style=for-the-badge&logo=clerk&logoColor=white)
+
+### 🔌 Hardware & Embedded Systems
+
+![Arduino](https://img.shields.io/badge/Arduino-1a6dff?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-0d4fc4?style=for-the-badge&logo=espressif&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-1a6dff?style=for-the-badge&logo=internetofthings&logoColor=white)
+
+### ☁️ Cloud, Deployment & DevOps
+
+![Vercel](https://img.shields.io/badge/Vercel-0d4fc4?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-1a6dff?style=for-the-badge&logo=render&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0d4fc4?style=for-the-badge&logo=railway&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-1a6dff?style=for-the-badge&logo=githubpages&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0d4fc4?style=for-the-badge&logo=razorpay&logoColor=white)
+
+### 🔧 Developer Tools & Platforms
+
 ![Git](https://img.shields.io/badge/Git-1a6dff?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=4D9FFF)
 ![VS Code](https://img.shields.io/badge/VS_Code-0d4fc4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-1a6dff?style=for-the-badge&logo=linux&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-0d4fc4?style=for-the-badge&logo=githubpages&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-0d4fc4?style=for-the-badge&logo=postman&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-1a6dff?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 </div>
 
