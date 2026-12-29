@@ -241,7 +241,7 @@ A smart parking management platform featuring real-time parking slot availabilit
 <!-- PROJECT 4: VISAGETRACK -->
 <td width="50%" valign="top">
 
-<h3 align="center">🧑‍💻 VisageTrack – Smart Attendance</h3>
+<h3 align="center">🧑‍💻 Attendly – Smart Attendance</h3>
 
 <p align="center">
 An intelligent, full-stack attendance management system featuring real-time facial recognition, blink-based liveness verification, automated attendance tracking, analytics and report generation.
