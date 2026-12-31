@@ -353,8 +353,9 @@ An AI-powered road damage detection system built using YOLOv8. Trained on 665 an
 
 ### 💻 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF"
-  height="180" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=debxarjun&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF4ECD&text_color=FFFFFF"
+     height="180"
+     alt="Most Used Languages" />
 
 </div>
 
